@@ -28,11 +28,12 @@ public class Timer : MonoBehaviour
 
                 if(seconds != currentTime) Debug.Log("Time Remaining: " + seconds);
 
+                if(seconds == rushStartTime && RushModeManager.Instance.isRushActive == false)
+                {
+                    RushModeManager.Instance.ActivateRushMode();
+                }
+
                 currentTime = seconds;
-            }
-            else if(timeRemaining == rushStartTime)
-            {
-                RushModeManager.Instance.ActivateRushMode();
             }
             else
             {

@@ -19,9 +19,8 @@ public class EnemyBehaviour : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        //CheckForRush();
+        CheckForRush();
         
-
         rb = GetComponent<Rigidbody>();
         TogglePhysics(false);
         player = GameObject.FindWithTag("Player");
