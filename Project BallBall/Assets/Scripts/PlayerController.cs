@@ -104,4 +104,12 @@ public class PlayerController : MonoBehaviour
     {
         return finalDirection;
     }
+
+    private void OnTriggerExit(Collider other)
+    {
+        if(other.gameObject.tag == "Bounds")
+        {
+            Destroy(gameObject);
+        }
+    }
 }
