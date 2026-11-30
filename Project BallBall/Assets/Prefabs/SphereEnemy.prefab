@@ -150,9 +150,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBehaviour
   agent: {fileID: 5111044688566931309}
-  <pointValue>k__BackingField: 0
-  moveSpeed: 1.5
-  <launchForce>k__BackingField: 10
+  <pointValue>k__BackingField: 1
+  moveSpeed: 5
+  <launchForce>k__BackingField: 50
 --- !u!54 &511368560744661918
 Rigidbody:
   m_ObjectHideFlags: 0
