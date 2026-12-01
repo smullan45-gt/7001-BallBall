@@ -9,6 +9,7 @@ public class PlayerController : MonoBehaviour
     private CharacterController charCon;
 
     public float speed;
+    private float tempSpeed;
     public float turnSpeed;
     public float gravity = -9.8f;
 
@@ -31,6 +32,8 @@ public class PlayerController : MonoBehaviour
         batAction.Enable();
         charCon = GetComponent<CharacterController>();
         cam = Camera.main.transform; //Cam now equals camera's position and rotation
+
+        tempSpeed = speed;
     }
 
     // Update is called once per frame
@@ -88,6 +91,10 @@ public class PlayerController : MonoBehaviour
             batSwinging = true;
             StartCoroutine(BatSwing());
         }
+        else if(batSwinging == true)
+        {
+            speed = 0;
+        }
     }
 
     IEnumerator BatSwing()
@@ -98,6 +105,7 @@ public class PlayerController : MonoBehaviour
         bat.GetComponent<Animator>().Play("New State");
         bat.tag = "Untagged";
         batSwinging = false;
+        speed = tempSpeed;
     }
 
     public Vector3 GetPlayerDirection()
