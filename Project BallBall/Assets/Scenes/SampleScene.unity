@@ -1090,7 +1090,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   timeRemaining: 60
-  rushStartTime: 30
+  rushStartTime: 55
 --- !u!114 &1741095188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1121,7 +1121,7 @@ MonoBehaviour:
   pointMultiplier: 2
   enemySpeedMultiplier: 2
   enemyLaunchMultiplier: 1
-  rushSpawnRate: 4
+  rushSpawnRate: 1
   isRushActive: 0
 --- !u!114 &1741095190
 MonoBehaviour:
@@ -1412,6 +1412,24 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
   m_PrefabInstance: {fileID: 6493286543245631481}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1948532533 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3004001426329540630, guid: 1ff04c47d48ca704ea1ea3eb95533f4d, type: 3}
+  m_PrefabInstance: {fileID: 4264545728245280083}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1948532539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1948532533}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72654962b195d7849a5d5a52160d223c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBoundsCheck
+  enemyPrefab: {fileID: 4455172071081301527, guid: 1835bf552358244469c1625f020d809f, type: 3}
 --- !u!1 &2111257661
 GameObject:
   m_ObjectHideFlags: 0
@@ -1667,7 +1685,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3004001426329540630, guid: 1ff04c47d48ca704ea1ea3eb95533f4d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1948532539}
   m_SourcePrefab: {fileID: 100100000, guid: 1ff04c47d48ca704ea1ea3eb95533f4d, type: 3}
 --- !u!1001 &6084165992273330780
 PrefabInstance:

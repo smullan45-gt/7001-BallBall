@@ -44,7 +44,7 @@ public class EnemyBehaviour : MonoBehaviour
         agent.speed = moveSpeed;
     }
 
-    void TogglePhysics(bool isPhysics)
+    public void TogglePhysics(bool isPhysics)
     {
         if(isPhysics == true)
         {
