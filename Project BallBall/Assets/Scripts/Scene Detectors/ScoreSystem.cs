@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class ScoreSystem : MonoBehaviour
 {
-    public float currentScore;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -20,8 +19,8 @@ public class ScoreSystem : MonoBehaviour
         if(other.gameObject.tag == "Enemy")
         {
             Destroy(other.gameObject);
-            currentScore += other.gameObject.GetComponent<EnemyBehaviour>().pointValue;
-            Debug.Log("SCORE!!! Current Score: " + currentScore);
+            ScoreManager.Instance.currentScore += other.gameObject.GetComponent<EnemyBehaviour>().pointValue;
+            Debug.Log("SCORE!!! Current Score: " + ScoreManager.Instance.currentScore);
         }
     }
 }
