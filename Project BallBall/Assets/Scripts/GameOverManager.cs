@@ -1,0 +1,39 @@
+using UnityEngine;
+
+public class GameOverManager : MonoBehaviour
+{
+    public static GameOverManager Instance;
+    public bool isGameOver;
+    
+    private void Awake()
+    {
+        Instance = this;
+        isGameOver = false;
+    }
+
+    // Update is called once per frame
+    public void GameOver()
+    {
+        isGameOver = true;
+
+        ShutUpInvokers();
+        DestroySpawnedObjects();
+
+    }
+
+    void ShutUpInvokers()
+    {
+        gameObject.GetComponent<EnemySpawner>().GameOver();
+        gameObject.GetComponent<PowerupSpawner>().GameOver();
+    }
+
+    void DestroySpawnedObjects()
+    {
+        GameObject[] destroyList = GameObject.FindGameObjectsWithTag("Enemy");
+
+        foreach(GameObject enemy in destroyList)
+        {
+            Destroy(enemy);
+        }
+    }
+}

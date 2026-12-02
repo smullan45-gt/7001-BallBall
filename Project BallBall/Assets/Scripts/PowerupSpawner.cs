@@ -25,4 +25,9 @@ public class PowerupSpawner : SuperSpawner
             randomSpawner.SpawnPowerup(powerupList[randomPowerup]);
         }
     }
+
+    public void GameOver()
+    {
+        CancelSpawnInvoke("SpawnPowerups");
+    }
 }

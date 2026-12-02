@@ -7,6 +7,7 @@ public class PlayerBoundsCheck : MonoBehaviour
         if(other.gameObject.tag == "Bounds")
         {
             Destroy(gameObject);
+            GameOverManager.Instance.GameOver();
         }
     }
 }

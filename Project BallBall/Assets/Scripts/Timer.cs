@@ -19,7 +19,7 @@ public class Timer : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(isTimerRunning)
+        if(isTimerRunning && GameOverManager.Instance.isGameOver == false)
         {
             if(timeRemaining > 0)
             {
@@ -41,6 +41,10 @@ public class Timer : MonoBehaviour
                 timeRemaining = 0.0f;
                 isTimerRunning = false;
             }
+        }
+        else if(GameOverManager.Instance.isGameOver == true)
+        {
+            
         }
     }
 }

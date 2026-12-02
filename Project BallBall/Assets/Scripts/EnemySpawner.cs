@@ -25,4 +25,9 @@ public class EnemySpawner : SuperSpawner
 
         randomSpawner.SpawnEnemy(enemyPrefab);
     }
+
+    public void GameOver()
+    {
+        CancelSpawnInvoke("SpawnEnemies");
+    }
 }
