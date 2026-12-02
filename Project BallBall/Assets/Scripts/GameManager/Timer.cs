@@ -37,6 +37,7 @@ public class Timer : MonoBehaviour
             }
             else
             {
+                GameOverManager.Instance.GameOver();
                 Debug.Log("TIME UP! Final Score: " + scoreCounter.currentScore);
                 timeRemaining = 0.0f;
                 isTimerRunning = false;

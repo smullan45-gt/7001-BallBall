@@ -14,11 +14,13 @@ public class GameOverManager : MonoBehaviour
     // Update is called once per frame
     public void GameOver()
     {
-        isGameOver = true;
+        if(isGameOver == false)
+        {
+            isGameOver = true;
 
-        ShutUpInvokers();
-        DestroySpawnedObjects();
-
+            ShutUpInvokers();
+            DestroySpawnedObjects();
+        }
     }
 
     void ShutUpInvokers()
