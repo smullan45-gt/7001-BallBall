@@ -11,7 +11,6 @@ public class PowerupBehaviour : MonoBehaviour
 
     private bool isGrown = false;
 
-    private EnemySpawner spawnManager;
     private Spawner originSpawner;
 
     private GameObject[] enemyList;
@@ -20,7 +19,6 @@ public class PowerupBehaviour : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        spawnManager = GameObject.Find("GameManager").GetComponent<EnemySpawner>();
         goalPostList = GameObject.FindGameObjectsWithTag("Posts");
 
         FindOriginSpawner();
@@ -62,7 +60,6 @@ public class PowerupBehaviour : MonoBehaviour
     {
         Debug.Log("Freeze!");
         DestroyPowerup(gameObject);
-        spawnManager.FreezeSpawners(freezeTime);
         enemyList = GameObject.FindGameObjectsWithTag("Enemy");
         GroupFreezeEnemies(enemyList);
     }

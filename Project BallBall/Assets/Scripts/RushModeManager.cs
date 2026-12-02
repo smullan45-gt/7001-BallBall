@@ -38,7 +38,7 @@ public class RushModeManager : MonoBehaviour
 
         isRushActive = true;
 
-        spawnManager.CancelSpawnInvoke();
-        spawnManager.StartInvoke(0.0f, rushSpawnRate);
+        spawnManager.CancelSpawnInvoke("SpawnEnemies");
+        spawnManager.StartInvoke("SpawnEnemies", 0.0f, rushSpawnRate);
     }
 }

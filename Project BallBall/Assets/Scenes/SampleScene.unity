@@ -1052,6 +1052,7 @@ GameObject:
   - component: {fileID: 1741095186}
   - component: {fileID: 1741095187}
   - component: {fileID: 1741095188}
+  - component: {fileID: 1741095191}
   - component: {fileID: 1741095189}
   - component: {fileID: 1741095190}
   m_Layer: 0
@@ -1102,9 +1103,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 879ac04c10262f44ba90a68cb57cfc28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  powerupList:
-  - {fileID: 6663449894584797776, guid: cf6199b2042a78744ae9927e3fb4a34f, type: 3}
-  - {fileID: 5336918757723107636, guid: be982d784581f4f44a1c473b85d36bee, type: 3}
   enemyPrefab: {fileID: 4455172071081301527, guid: 1835bf552358244469c1625f020d809f, type: 3}
   <startup>k__BackingField: 2
   <interval>k__BackingField: 5
@@ -1154,6 +1152,23 @@ MonoBehaviour:
       m_Action: Reset
       m_Flags: 0
     m_Flags: 0
+--- !u!114 &1741095191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1741095185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 299ce43f7c220de41a13343b0d763181, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PowerupSpawner
+  powerupList:
+  - {fileID: 6663449894584797776, guid: cf6199b2042a78744ae9927e3fb4a34f, type: 3}
+  - {fileID: 5336918757723107636, guid: be982d784581f4f44a1c473b85d36bee, type: 3}
+  <startup>k__BackingField: 10
+  <interval>k__BackingField: 7
 --- !u!1001 &1761526002
 PrefabInstance:
   m_ObjectHideFlags: 0
