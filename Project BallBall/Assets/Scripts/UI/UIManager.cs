@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour
 {
@@ -28,5 +29,10 @@ public class UIManager : MonoBehaviour
 
         finalScoreText.text = "Final Score: " + ScoreManager.Instance.currentScore;
         finalScoreText.gameObject.SetActive(true);
+    }
+
+    public void ReturnToMainMenu()
+    {
+        SceneManager.LoadScene("MainMenu");
     }
 }
