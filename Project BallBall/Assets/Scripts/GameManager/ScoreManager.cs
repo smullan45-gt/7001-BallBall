@@ -6,11 +6,20 @@ public class ScoreManager : MonoBehaviour
     public static ScoreManager Instance;
 
     public int currentScore;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Awake()
     {
         Instance = this;
         LoadScore();
+        UpdateScore(0);
+    }
+
+    public void UpdateScore(int scoreToAdd)
+    {
+        currentScore += scoreToAdd;
+        Debug.Log("SCORE!!! Current Score: " + currentScore);
+        UIManager.Instance.scoreText.text = "Score: " + currentScore;
     }
 
     

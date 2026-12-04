@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class RushModeManager : MonoBehaviour
 {
@@ -38,7 +39,20 @@ public class RushModeManager : MonoBehaviour
 
         isRushActive = true;
 
+        StartCoroutine(DisplayRushText());
+
         spawnManager.CancelSpawnInvoke("SpawnEnemies");
         spawnManager.StartInvoke("SpawnEnemies", 0.0f, rushSpawnRate);
+    }
+
+    IEnumerator DisplayRushText()
+    {
+        UIManager.Instance.rushTitleText.gameObject.SetActive(true);
+        UIManager.Instance.rushDescText.gameObject.SetActive(true);
+        
+        yield return new WaitForSeconds(3.0f);
+
+        UIManager.Instance.rushTitleText.gameObject.SetActive(false);
+        UIManager.Instance.rushDescText.gameObject.SetActive(false);
     }
 }

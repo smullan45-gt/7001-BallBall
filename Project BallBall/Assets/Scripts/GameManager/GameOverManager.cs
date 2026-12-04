@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public class GameOverManager : MonoBehaviour
 {
@@ -20,6 +21,7 @@ public class GameOverManager : MonoBehaviour
 
             ShutUpInvokers();
             DestroySpawnedObjects();
+            UIManager.Instance.SetGameOverScreen();
         }
     }
 

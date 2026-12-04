@@ -19,8 +19,7 @@ public class ScoreSystem : MonoBehaviour
         if(other.gameObject.tag == "Enemy")
         {
             Destroy(other.gameObject);
-            ScoreManager.Instance.currentScore += other.gameObject.GetComponent<EnemyBehaviour>().pointValue;
-            Debug.Log("SCORE!!! Current Score: " + ScoreManager.Instance.currentScore);
+            ScoreManager.Instance.UpdateScore(other.gameObject.GetComponent<EnemyBehaviour>().pointValue);
         }
     }
 }
