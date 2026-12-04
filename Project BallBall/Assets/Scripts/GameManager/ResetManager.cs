@@ -15,8 +15,13 @@ public class ResetManager : MonoBehaviour
     {
         if(resetAction.triggered)
         {
-            Debug.Log("RESETTING SCENE");
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            ResetScene();
         }
+    }
+
+    public void ResetScene()
+    {
+        Debug.Log("RESETTING SCENE");
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

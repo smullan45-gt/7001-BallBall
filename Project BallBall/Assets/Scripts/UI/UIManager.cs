@@ -11,6 +11,8 @@ public class UIManager : MonoBehaviour
     public TextMeshProUGUI rushTitleText;
     public TextMeshProUGUI rushDescText;
 
+    public GameObject gameOverButtons;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Awake()
     {
@@ -22,6 +24,7 @@ public class UIManager : MonoBehaviour
         scoreText.gameObject.SetActive(false);
 
         gameOverText.gameObject.SetActive(true);
+        gameOverButtons.SetActive(true);
 
         finalScoreText.text = "Final Score: " + ScoreManager.Instance.currentScore;
         finalScoreText.gameObject.SetActive(true);
