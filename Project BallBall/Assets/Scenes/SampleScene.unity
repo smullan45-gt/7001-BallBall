@@ -2871,7 +2871,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   timeRemaining: 60
-  rushStartTime: 55
+  rushStartTime: 20
 --- !u!114 &1741095188
 MonoBehaviour:
   m_ObjectHideFlags: 0
