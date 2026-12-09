@@ -1,11 +1,11 @@
 using UnityEngine;
 
-public class Spawner : MonoBehaviour
+public class Spawner : MonoBehaviour //object class for each spawner
 {
     bool hasPowerup = false;
     Vector3 powerupSpawnYOffset = new Vector3(0, 1.0f, 0);
 
-    public void SetHasPowerup(bool toggle)
+    public void SetHasPowerup(bool toggle) //set true when spawner has a powerups above it
     {
         hasPowerup = toggle;
     }
@@ -14,6 +14,8 @@ public class Spawner : MonoBehaviour
     {
         return hasPowerup;
     }
+
+    //spawn either enemies or powerups, depending on request
 
     public void SpawnEnemy(GameObject enemy)
     {

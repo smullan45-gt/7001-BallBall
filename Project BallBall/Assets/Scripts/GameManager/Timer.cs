@@ -21,7 +21,7 @@ public class Timer : MonoBehaviour
     {
         if(isTimerRunning && GameOverManager.Instance.isGameOver == false)
         {
-            if(timeRemaining > 0)
+            if(timeRemaining > 0) //Count time down and display the per-second change
             {
                 timeRemaining -= Time.deltaTime;
                 float seconds = Mathf.FloorToInt(timeRemaining % 60);
@@ -37,15 +37,12 @@ public class Timer : MonoBehaviour
             }
             else
             {
+                //end game on time out
                 GameOverManager.Instance.GameOver();
                 Debug.Log("TIME UP! Final Score: " + ScoreManager.Instance.currentScore);
                 timeRemaining = 0.0f;
                 isTimerRunning = false;
             }
-        }
-        else if(GameOverManager.Instance.isGameOver == true)
-        {
-            
         }
     }
 }

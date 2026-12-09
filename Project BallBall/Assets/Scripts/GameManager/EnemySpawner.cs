@@ -8,7 +8,7 @@ public class EnemySpawner : SuperSpawner
 
     [field: SerializeField] private float startup {get; set;}
     [field: SerializeField] private float interval {get; set;}
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
         FindSpawners();
@@ -16,7 +16,6 @@ public class EnemySpawner : SuperSpawner
         StartInvoke("SpawnEnemies", startup, interval);
     }
 
-    // Update is called once per frame
     void SpawnEnemies()
     {
         Spawner randomSpawner = FindRandomSpawner();

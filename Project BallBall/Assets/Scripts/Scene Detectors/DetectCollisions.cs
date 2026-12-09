@@ -14,21 +14,15 @@ public class DetectCollisions : MonoBehaviour
         character = GameObject.Find("Face");
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     private void OnCollisionEnter(Collision other)
     {
         if(other.gameObject.tag == "Enemy" && gameObject.tag == "Bat")
         {
             Debug.Log("THWACK!");
-            other.gameObject.GetComponent<EnemyBehaviour>().HitEnemy(stunTime);
-            Vector3 playerDirection = character.transform.forward;
-            playerDirection.y = launchAngleY;
-            other.gameObject.GetComponent<Rigidbody>().AddForce(playerDirection * batForce, ForceMode.Impulse);  
+            other.gameObject.GetComponent<EnemyBehaviour>().HitEnemy(stunTime); //stun enemy
+            Vector3 playerDirection = character.transform.forward; //set launch direction
+            playerDirection.y = launchAngleY; //add Y launch angle
+            other.gameObject.GetComponent<Rigidbody>().AddForce(playerDirection * batForce, ForceMode.Impulse);
         }
     }
 }

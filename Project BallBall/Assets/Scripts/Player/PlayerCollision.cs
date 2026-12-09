@@ -5,7 +5,7 @@ public class PlayerCollision : MonoBehaviour
     public float launchForce = 10.0f;
     public float playerMass = 3.0f;
 
-    public Vector3 impact = Vector3.zero;
+    public Vector3 impact = Vector3.zero; //impact of enemy collision on player
 
     private CharacterController charCon;
 
@@ -18,10 +18,10 @@ public class PlayerCollision : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(impact.magnitude > 0.2f)
+        if(impact.magnitude > 0.2f) //if enemy force is great enough, launch the player
         {
             charCon.Move(impact * Time.deltaTime);
-            impact = Vector3.Lerp(impact, Vector3.zero, 5 * Time.deltaTime);
+            impact = Vector3.Lerp(impact, Vector3.zero, 5 * Time.deltaTime); //player slows to a stop afterward
         }
     }
 
@@ -32,10 +32,10 @@ public class PlayerCollision : MonoBehaviour
         {
             launchDirection.y = -launchDirection.y;
         }
-        impact += launchDirection * (lForce / playerMass);
+        impact += launchDirection * (lForce / playerMass); //apply enemy force to player
     }
 
-    private void OnCollisionEnter(Collision other)
+    private void OnCollisionEnter(Collision other) //on collision, set launch direction and apply force
     {
         if(other.gameObject.tag == "Enemy")
         {

@@ -11,7 +11,7 @@ public class ScoreManager : MonoBehaviour
     void Awake()
     {
         Instance = this;
-        LoadScore();
+        //LoadScore();
         UpdateScore(0);
     }
 
@@ -22,8 +22,8 @@ public class ScoreManager : MonoBehaviour
         UIManager.Instance.scoreText.text = "Score: " + currentScore;
     }
 
-    
-    [System.Serializable]
+    //PERSISTANT DATA NOT IN USE _ PORTENTIALLY IMPLEMENT NEXT SEMESTER
+    /* [System.Serializable]
     class SaveData
     {
         public int highScore;
@@ -49,5 +49,5 @@ public class ScoreManager : MonoBehaviour
 
             currentScore = data.highScore;
         }
-    }
+    } */
 }

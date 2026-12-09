@@ -4,6 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class ResetManager : MonoBehaviour
 {
+    //RESET ACTION IS FOR DEBUG ONLY, RESET SHOULD ONLY BE USED IN MENUS
     public InputAction resetAction;
 
     void Start()

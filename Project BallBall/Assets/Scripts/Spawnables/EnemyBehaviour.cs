@@ -12,6 +12,7 @@ public class EnemyBehaviour : MonoBehaviour
 
     private Rigidbody rb;
 
+    [Header("ENEMY VALUE")]
     [field: SerializeField] public int pointValue {get; set;}
     [SerializeField] private float moveSpeed;
     [field: SerializeField] public float launchForce {get; set;}
@@ -26,7 +27,7 @@ public class EnemyBehaviour : MonoBehaviour
         player = GameObject.FindWithTag("Player");
     }
 
-    void CheckForRush()
+    void CheckForRush() //if rush mode is active, increase several enemy values
     {
         if(RushModeManager.Instance.isRushActive == true)
         {
@@ -44,7 +45,7 @@ public class EnemyBehaviour : MonoBehaviour
         agent.speed = moveSpeed;
     }
 
-    public void TogglePhysics(bool isPhysics)
+    public void TogglePhysics(bool isPhysics) //Toggle NavMesh on, RB off and vice versa
     {
         if(isPhysics == true)
         {
@@ -92,7 +93,7 @@ public class EnemyBehaviour : MonoBehaviour
         TogglePhysics(false);
     }
 
-    private void OnTriggerExit(Collider other)
+    private void OnTriggerExit(Collider other) //Destroy enemies if they leave bounds
     {
         if(other.gameObject.tag == "Bounds")
         {

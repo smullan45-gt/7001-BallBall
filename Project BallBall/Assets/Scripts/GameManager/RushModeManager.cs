@@ -27,13 +27,7 @@ public class RushModeManager : MonoBehaviour
         isRushActive = false;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-
-    }
-
-    public void ActivateRushMode()
+    public void ActivateRushMode() //activate rush, increase enemy spawn rate
     {
         Debug.Log("RUSH MODE ACTIVATED!!!");
 

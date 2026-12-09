@@ -26,7 +26,7 @@ public class PowerupBehaviour : MonoBehaviour
 
     void FindOriginSpawner()
     {
-        if (Physics.Raycast(transform.position, -transform.up, out RaycastHit hit, rayDistance))
+        if (Physics.Raycast(transform.position, -transform.up, out RaycastHit hit, rayDistance)) //Cast ray below powerup to find spawner
         {
             Debug.Log(hit.collider.name);
 
@@ -41,7 +41,7 @@ public class PowerupBehaviour : MonoBehaviour
         }
     }
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter(Collider other) //when player hits powerup, activate power
     {
         if (other.gameObject.tag == "Player")
         {
@@ -64,7 +64,7 @@ public class PowerupBehaviour : MonoBehaviour
         GroupFreezeEnemies(enemyList);
     }
 
-    void GroupFreezeEnemies(GameObject[] enemyList)
+    void GroupFreezeEnemies(GameObject[] enemyList) //use enemy hit method to freeze them
     {
         foreach (GameObject enemy in enemyList)
         {
@@ -77,7 +77,7 @@ public class PowerupBehaviour : MonoBehaviour
         gameObject.transform.Translate(new Vector3(0.0f, -10.0f, 0.0f)); //powerup cannot be destroyed until coroutine is done
         if (isGrown == false)
         {
-            foreach (GameObject goalPost in goalPostList)
+            foreach (GameObject goalPost in goalPostList) //grow every goalpost
             {
                 goalPost.transform.localScale *= growthScale;
             }
@@ -92,7 +92,7 @@ public class PowerupBehaviour : MonoBehaviour
     {
         yield return new WaitForSeconds(growTime);
         Debug.Log("Should start foreach...");
-        foreach (GameObject goalPost in goalPostList)
+        foreach (GameObject goalPost in goalPostList) //shrink every goalpost
         {
             Debug.Log("Shrinking Goals");
             goalPost.transform.localScale /= growthScale;
@@ -102,7 +102,7 @@ public class PowerupBehaviour : MonoBehaviour
         DestroyPowerup(gameObject);
     }
 
-    void DestroyPowerup(GameObject gameObject)
+    void DestroyPowerup(GameObject gameObject) //destroy enemy and tell spawner it is free
     {
         Destroy(gameObject);
         originSpawner.SetHasPowerup(false);

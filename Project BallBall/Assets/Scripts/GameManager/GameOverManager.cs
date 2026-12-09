@@ -15,7 +15,7 @@ public class GameOverManager : MonoBehaviour
     // Update is called once per frame
     public void GameOver()
     {
-        if(isGameOver == false)
+        if(isGameOver == false) //when gameover is called - turn off all spawners, kill all enemies
         {
             isGameOver = true;
 
