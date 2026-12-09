@@ -26,7 +26,12 @@ public class Timer : MonoBehaviour
                 timeRemaining -= Time.deltaTime;
                 float seconds = Mathf.FloorToInt(timeRemaining % 60);
 
-                if(seconds != currentTime) Debug.Log("Time Remaining: " + seconds);
+                if(seconds != currentTime) 
+                {
+                    Debug.Log("Time Remaining: " + seconds);
+                    UIManager.Instance.timerText.text = "Time: " + seconds;
+                }
+                
 
                 if(seconds == rushStartTime && RushModeManager.Instance.isRushActive == false)
                 {
