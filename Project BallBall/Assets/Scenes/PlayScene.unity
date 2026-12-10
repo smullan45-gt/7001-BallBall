@@ -2785,7 +2785,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -8.96
+      value: 10.15
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2793,7 +2793,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 15.46
+      value: 6.55
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3210,7 +3210,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.57
+      value: -0.64
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3272,7 +3272,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.94
+      value: -0.33
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3785,7 +3785,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.85
+      value: 6.26
       objectReference: {fileID: 0}
     - target: {fileID: 6604168135463382647, guid: f20015434828c8a428b980ed4ebd4675, type: 3}
       propertyPath: m_LocalRotation.w
